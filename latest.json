@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repository": "Sushant-Nemade/airbnb-price-workbench",
   "source_sha": "96282db54baac19a5a37b748dd223ec44a50912e",
-  "berlin_date": "2026-11-23",
-  "run_id": "45279938782",
+  "berlin_date": "2026-12-14",
+  "run_id": "49197816919",
   "status": "no-safe-change",
   "stages": [
     {
@@ -22,7 +22,7 @@
         "skipped": 0,
         "passed": 18
       },
-      "evidence_sha256": "1d428cc5df3a8346d057e3dfe0cc1ca9826cc61b5d94631dae67acaad0a55aec"
+      "evidence_sha256": "4b6d4f1abbae81aa9f177a5b9cf816892a3baac10f3575c6cb5a49b5f78d6b17"
     },
     {
       "name": "baseline-integration",
@@ -40,7 +40,7 @@
         "skipped": 0,
         "passed": 3
       },
-      "evidence_sha256": "f6ab03b6ff9878512e85f8e7c3ba1ea75af806b2ea6afc96e7b8af7eaacd3877"
+      "evidence_sha256": "d757b28bfe8e079ebddeac4f83c3daa500b383fe3cfc2d8b6a3f01a5250780cc"
     }
   ],
   "model": {
@@ -70,10 +70,10 @@
     "errors": 0,
     "skipped": 0,
     "concurrency": 1,
-    "duration_seconds": 17.377500388,
-    "cpu_process_seconds": 17.616039646999997,
-    "journey_p95_ms": 18.000000000000004,
-    "journey_p99_ms": 20.0,
+    "duration_seconds": 16.43223884400001,
+    "cpu_process_seconds": 16.739792835,
+    "journey_p95_ms": 17.0,
+    "journey_p99_ms": 19.0,
     "http_request_count": null,
     "limitations": "Serial repeated regression journeys, NOT simultaneous users/browsers or a production capacity SLA. Test-defined mocks/fixtures remain in effect. HTTP requests are not independently counted.",
     "passed": true
@@ -105,8 +105,8 @@
     "response_bytes": 804
   },
   "detail": "The function already handles the case where the listing does not have a value for a specific attribute.",
-  "duration_seconds": 387.880508672,
-  "generated_at_utc": "2026-11-23T22:34:52.565574+00:00",
-  "published_at_utc": "2026-11-23T22:35:11.740305+00:00",
-  "run_url": "https://github.com/Sushant-Nemade/airbnb-price-workbench/actions/runs/45279938782"
+  "duration_seconds": 349.453761156,
+  "generated_at_utc": "2026-12-14T02:27:23.820762+00:00",
+  "published_at_utc": "2026-12-14T02:27:38.412725+00:00",
+  "run_url": "https://github.com/Sushant-Nemade/airbnb-price-workbench/actions/runs/49197816919"
 }
